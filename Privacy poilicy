@@ -1,0 +1,131 @@
+
+
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Spotter - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #58a6ff;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #58a6ff;
+            font-size: 1.4em;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #21262d;
+            padding-bottom: 8px;
+        }
+        p, li {
+            margin-bottom: 10px;
+            color: #c9d1d9;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        .effective-date {
+            color: #8b949e;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        a { color: #58a6ff; }
+        .highlight {
+            background: #161b22;
+            border: 1px solid #21262d;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 16px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">Effective Date: April 11, 2026</p>
+        <p><strong>AI Spotter</strong> ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>AI Spotter collects minimal data necessary to provide its core functionality:</p>
+        <ul>
+            <li><strong>Content You Submit for Analysis:</strong> When you use the scan feature, video frames or images are temporarily sent to our servers for AI analysis. These are processed in real-time and are not permanently stored.</li>
+            <li><strong>Community Votes:</strong> Anonymous votes (Real/AI) that users cast on scanned content are stored to provide community feedback ratings.</li>
+            <li><strong>URLs:</strong> URLs of content you scan are used to track community votes across users. No browsing history is collected.</li>
+        </ul>
+
+        <h2>2. Information We Do NOT Collect</h2>
+        <div class="highlight">
+            <ul>
+                <li>We do <strong>not</strong> collect personal information (name, email, phone number)</li>
+                <li>We do <strong>not</strong> use the device camera</li>
+                <li>We do <strong>not</strong> collect or share advertising IDs</li>
+                <li>We do <strong>not</strong> track your location</li>
+                <li>We do <strong>not</strong> access your contacts or call logs</li>
+                <li>We do <strong>not</strong> require user accounts or login</li>
+            </ul>
+        </div>
+
+        <h2>3. How We Use Your Information</h2>
+        <ul>
+            <li><strong>AI Content Detection:</strong> Submitted images/frames are analyzed using third-party AI services (OpenAI) to determine whether content is AI-generated or real.</li>
+            <li><strong>Community Ratings:</strong> Anonymous vote data is aggregated to show community consensus on scanned content.</li>
+        </ul>
+
+        <h2>4. Data Storage and Security</h2>
+        <ul>
+            <li>Detection results and community votes are stored securely in our database.</li>
+            <li>Image frames submitted for analysis are processed in real-time and not permanently retained.</li>
+            <li>All data transmission between the app and our servers uses HTTPS encryption.</li>
+        </ul>
+
+        <h2>5. Third-Party Services</h2>
+        <p>The app uses the following third-party services:</p>
+        <ul>
+            <li><strong>OpenAI API:</strong> For AI content analysis. Submitted frames are sent to OpenAI for processing. Please refer to <a href="https://openai.com/privacy" target="_blank">OpenAI's Privacy Policy</a> for their data handling practices.</li>
+            <li><strong>Expo:</strong> For app delivery and updates. See <a href="https://expo.dev/privacy" target="_blank">Expo's Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>6. Permissions</h2>
+        <p>The app requests the following device permissions:</p>
+        <ul>
+            <li><strong>Internet Access:</strong> Required to communicate with our analysis servers.</li>
+            <li><strong>Read Media/Storage:</strong> Required only if you choose to upload images from your gallery for analysis.</li>
+        </ul>
+        <p>The app does <strong>not</strong> request camera, microphone, location, or contacts permissions.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>AI Spotter is not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have questions or concerns about this Privacy Policy, please contact us at:</p>
+        <p><strong>Email:</strong> bewokon@gmail.com</p>
+
+        <br><br>
+        <p style="color: #8b949e; font-size: 0.85em; text-align: center;">&copy; 2026 AI Spotter. All rights reserved.</p>
+    </div>
+</body>
+</html>
+```
